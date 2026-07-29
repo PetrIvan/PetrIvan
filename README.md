@@ -26,4 +26,5 @@ often in music and creative software.
 [Writing](https://petrivan.com/blog/) ·
 [Résumé](https://petrivan.com/petr-ivan-resume.pdf) ·
 [LinkedIn](https://www.linkedin.com/in/petr-ivan) ·
+[X](https://x.com/petrivanml) ·
 [Email](mailto:hi@petrivan.com)
